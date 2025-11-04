@@ -1,0 +1,22 @@
+/* ===== Estilos generales ===== */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* ===== Encabezado ===== */
+header {
+  background: linear-gradient(90deg, #000000, #6610f2);
+  color: white;
+}
+
+/* ===== Sección de habilidades ===== */
+#habilidades i {
+  margin-bottom: 10px;
+}
+
+#habilidades p {
+  font-weight: bold;
+}
+
